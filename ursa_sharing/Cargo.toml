@@ -18,11 +18,11 @@ impl_tests = []
 
 [dependencies]
 generic-array = "0.12"
-rand = "0.7"
+rand = "0.10"
 zeroize = { version = "1.1", features = ["zeroize_derive"] }
 
 [dev-dependencies]
-curve25519-dalek = "3.0"
+curve25519-dalek = "4.1"
 digest = { version = "0.8", features = ["std"] }
 ff = "0.8"
 ff-zeroize = "0.6"
